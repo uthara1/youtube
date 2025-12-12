@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #fff;
+    color: #000;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    width: 120px;
+}
+
+/* SEARCH BAR */
+.center {
+    display: flex;
+    align-items: center;
+}
+
+.searchBox {
+    padding: 8px;
+    width: 350px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.searchBtn {
+    padding: 8px 15px;
+    border: none;
+    background: #ddd;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+}
+
+.mic {
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    background: #f4f4f4;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #222;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #ddd;
+}
+
+/* VIDEO GRID */
+.video-grid {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.video-card {
+    background: #eee;
+    height: 180px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* DARK MODE */
+.dark {
+    background: #181818;
+    color: white;
+}
+
+.dark .navbar {
+    background: #202020;
+    color: white;
+}
+
+.dark .sidebar {
+    background: #202020;
+}
+
+.dark .video-card {
+    background: #333;
+}
